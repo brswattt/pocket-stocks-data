@@ -1,0 +1,15 @@
+{
+ "ticker": "TDHG",
+ "name": "Tongda International Group Co., Ltd",
+ "cik": 2095898,
+ "v": 2,
+ "form": "F-1",
+ "filed": "2026-11-20",
+ "accession": "0001099910-26-000317",
+ "url": "https://www.sec.gov/Archives/edgar/data/2095898/000109991026000317/form_f-1.htm",
+ "chk": [
+  "price:not_found",
+  "shares:not_found",
+  "summary:not_found"
+ ]
+}
