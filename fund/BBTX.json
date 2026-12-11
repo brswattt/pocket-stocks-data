@@ -1,1 +1,1 @@
-{"annual":{"net_income":[[2024,-13741000],[2025,-41087000]],"revenue":[[2024,0],[2025,0]]},"current_ratio":6.1604,"eps":-2.08,"fb":["current_ratio","eps"],"src":"dataset","years_dividends":0}
+{"annual":{"net_income":[[2024,-13741000],[2025,-41087000]],"revenue":[[2024,0],[2025,0]]},"book_per_share":-6.8773,"chk":["current_ratio"],"current_ratio":4.3689,"eps":-2.08,"fb":["eps"],"src":"sec","years_dividends":0}
