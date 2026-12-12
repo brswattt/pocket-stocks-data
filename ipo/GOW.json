@@ -1,0 +1,15 @@
+{
+ "ticker": "GOW",
+ "name": "GOWell Energy Technology",
+ "cik": 2097702,
+ "v": 2,
+ "form": "F-1",
+ "filed": "2026-12-10",
+ "accession": "0001213900-26-128123",
+ "url": "https://www.sec.gov/Archives/edgar/data/2097702/000121390026128123/ea030976204ex-fee.htm",
+ "chk": [
+  "price:not_found",
+  "shares:not_found",
+  "summary:not_found"
+ ]
+}
