@@ -1,0 +1,15 @@
+{
+ "ticker": "EARS",
+ "name": "Earlens Corp",
+ "cik": 1490171,
+ "v": 2,
+ "form": "S-1/A",
+ "filed": "2026-12-15",
+ "accession": "0001193125-26-496491",
+ "url": "https://www.sec.gov/Archives/edgar/data/1490171/000119312526496491/na-20261215.htm",
+ "chk": [
+  "price:not_found",
+  "shares:not_found",
+  "revenue:columns"
+ ]
+}
