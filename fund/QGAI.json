@@ -1,1 +1,1 @@
-{"annual":{"net_income":[[2024,-178569],[2025,-199269]],"revenue":[[2024,0],[2025,0]]},"book_per_share":-0.0108,"current_ratio":0.0001,"eps":-0.12,"fb":["current_ratio","eps","book_per_share"],"src":"dataset","years_dividends":0}
+{"annual":{"eps":[[2017,0],[2018,0],[2024,-0.01],[2025,-0.01],[2026,-0.11]],"net_income":[[2017,-32858],[2018,-28167],[2024,-178569],[2025,-199269],[2026,-4520750]],"revenue":[[2017,128147],[2018,93550],[2024,0],[2025,0],[2026,0]]},"book_per_share":-0.0137,"current_ratio":0.0001,"eps":-0.11,"src":"sec","years_dividends":0}
