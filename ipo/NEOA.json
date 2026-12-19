@@ -1,0 +1,17 @@
+{
+ "ticker": "NEOA",
+ "name": "Neo Aeronautics, Inc.",
+ "cik": 2036444,
+ "v": 2,
+ "form": "S-1/A",
+ "filed": "2026-12-18",
+ "accession": "0001213900-26-130806",
+ "url": "https://www.sec.gov/Archives/edgar/data/2036444/000121390026130806/ea0315717-s1a3_neo.htm",
+ "price_low": 5.0,
+ "price_high": 5.0,
+ "priced": true,
+ "shares_after": 29500002.0,
+ "chk": [
+  "summary:not_found"
+ ]
+}
