@@ -1,0 +1,15 @@
+{
+ "ticker": "MDRN",
+ "name": "Modern Mining Technology Corp.",
+ "cik": 1898722,
+ "v": 2,
+ "form": "F-1",
+ "filed": "2026-12-22",
+ "accession": "0001213900-26-131957",
+ "url": "https://www.sec.gov/Archives/edgar/data/1898722/000121390026131957/ea0315830-f1_modern.htm",
+ "chk": [
+  "price:not_found",
+  "shares:not_found",
+  "summary:not_found"
+ ]
+}
