@@ -1,0 +1,15 @@
+{
+ "ticker": "ELOS",
+ "name": "Edge Total Intelligence Inc.",
+ "cik": 2086584,
+ "v": 2,
+ "form": "F-1",
+ "filed": "2026-12-28",
+ "accession": "0001493152-26-058415",
+ "url": "https://www.sec.gov/Archives/edgar/data/2086584/000149315226058415/formf-1.htm",
+ "chk": [
+  "price:not_found",
+  "shares:not_found",
+  "summary:not_found"
+ ]
+}
